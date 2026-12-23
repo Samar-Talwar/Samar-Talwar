@@ -196,3 +196,4 @@ samartalwarzillion0001@gmail.com
 ⭐️ If you like my work, consider starring one of my repositories!
 
 </p>
+[![AI-Atlas](https://getaiatlas.com/api/badge/Samar-Talwar)](https://getaiatlas.com/u/Samar-Talwar)
